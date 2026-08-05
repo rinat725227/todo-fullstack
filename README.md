@@ -88,16 +88,15 @@ todoList/
 └── package.json
 ```
 
-## 📸 Скриншоты приложения
+## 📸 Скриншоты
 
-<div align="center">
-  
-**Авторизация** | **Регистрация** | **Задачи** | **Создание** | **Профиль**
-:---:|:---:|:---:|:---:|:---:
-![Login](./screenshots/images/login.png) | ![Register](./screenshots/images/register.png) | ![Tasks](./screenshots/images/task.png) | ![Create](./screenshots/images/create_task.png) | ![Profile](./screenshots/images/profile.png)
-Экран входа | Регистрация | Список задач | Модалка задачи | Профиль пользователя
+Все скриншоты приложения находятся в папке [`/screenshots/images/`](./screenshots/images/):
 
-</div>
+- 📱 `login.png` — экран авторизации
+- 📝 `register.png` — экран регистрации  
+- ✅ `task.png` — список задач
+- ➕ `create_task.png` — создание новой задачи
+- 👤 `profile.png` — профиль пользователя
 
 ## Запуск локально
 
