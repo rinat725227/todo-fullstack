@@ -1,6 +1,6 @@
 # TODO Fullstack — NestJS + React Native
 
-Простой и понятный README для pet-project: backend на NestJS и мобильный клиент на React Native. Скриншоты находятся в папке `screenshots/images`.
+Fullstack pet-project: backend на NestJS и мобильный клиент на React Native.
 
 ## 🛠️ Стек технологий
 
@@ -52,6 +52,38 @@
 - 💾 Сохранение сессии между запусками
 - 📚 Swagger API документация
 
+## 📸 Скриншоты
+
+<p align="center">
+  <img src="screenshots/images/task.png" width="280" alt="Список задач" />
+</p>
+<p align="center"><b>Главный экран</b> — задачи, фильтры по статусу, прогресс-бар</p>
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="screenshots/images/login.png" width="220" alt="Авторизация" /><br>
+      <b>Авторизация</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/images/register.png" width="220" alt="Регистрация" /><br>
+      <b>Регистрация</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/images/create_task.png" width="220" alt="Создание задачи" /><br>
+      <b>Создание задачи</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/images/profile.png" width="220" alt="Профиль пользователя" /><br>
+      <b>Профиль пользователя</b>
+    </td>
+  </tr>
+</table>
+
 ## Структура проекта
 
 ```
@@ -76,16 +108,6 @@ todoList/
 └── package.json
 ```
 
-## 📸 Скриншоты
-
-Все скриншоты приложения находятся в папке [`/screenshots/images/`](./screenshots/images/):
-
-- 📱 `login.png` — экран авторизации
-- 📝 `register.png` — экран регистрации  
-- ✅ `task.png` — список задач
-- ➕ `create_task.png` — создание новой задачи
-- 👤 `profile.png` — профиль пользователя
-
 ## Запуск локально
 
 ### 1. Backend (NestJS + PostgreSQL)
@@ -107,9 +129,6 @@ npm run start:dev
 ```
 
 Backend поднимется на `http://localhost:3000`.
-
-**API документация (Swagger):**
-- 📚 http://localhost:3000/api — автогенерированная документация Swagger
 
 **Требования:**
 - Node.js 22+
@@ -192,14 +211,9 @@ Fullstack разработчик — NestJS + React Native + TypeScript.
 
 ## 🚀 Live Demo
 
-- **API Docs:** http://localhost:3000/api (Swagger)
-- **Health Check:** http://localhost:3000/health
+- **API Docs:** https://todo-fullstack-production-3138.up.railway.app/api (Swagger)
+- **Health Check:** https://todo-fullstack-production-3138.up.railway.app/health
 
-## 📚 Документация
-
-- [📖 DEPLOY.md](./DEPLOY.md) — инструкция деплоя на Railway
-- [💼 KWORK.md](./KWORK.md) — описание проекта для клиентов
-- [🔧 GITHUB_PUSH.md](./GITHUB_PUSH.md) — как пушить на GitHub
 
 ## 📄 Лицензия
 

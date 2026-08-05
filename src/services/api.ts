@@ -1,12 +1,7 @@
 import axios from 'axios';
-import { Platform } from 'react-native';
 import { getToken, removeToken } from './auth.service';
 
-const BASE_URL = Platform.select({
-  ios: 'http://localhost:3000',
-  android: 'http://10.0.2.2:3000',
-  default: 'http://localhost:3000',
-});
+const BASE_URL = 'https://todo-fullstack-prod.up.railway.app';у
 
 const api = axios.create({
   baseURL: BASE_URL,
