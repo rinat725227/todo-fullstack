@@ -19,5 +19,4 @@ export const typeOrmConfig: TypeOrmModuleOptions = {
   // Retry DB connection a few times (helps transient network issues on cloud providers)
   retryAttempts: process.env.TYPEORM_RETRY_ATTEMPTS ? parseInt(process.env.TYPEORM_RETRY_ATTEMPTS, 10) : 5,
   retryDelay: process.env.TYPEORM_RETRY_DELAY ? parseInt(process.env.TYPEORM_RETRY_DELAY, 10) : 3000,
-  keepConnectionAlive: true,
 };
