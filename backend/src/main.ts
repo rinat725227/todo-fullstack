@@ -3,6 +3,28 @@ import { ValidationPipe } from '@nestjs/common';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { AppModule } from './app.module';
 
+// Глобальная отладочная обработка необработанных ошибок — поможет собрать логи при падениях
+process.on('unhandledRejection', (reason, promise) => {
+  // eslint-disable-next-line no-console
+  console.error('Unhandled Rejection at:', promise, 'reason:', reason);
+});
+process.on('uncaughtException', (err) => {
+  // eslint-disable-next-line no-console
+  console.error('Uncaught Exception thrown:', err);
+  // Эксплицитно выйдем с кодом 1 — платформа покажет ошибку
+  process.exit(1);
+});
+process.on('SIGINT', () => {
+  // eslint-disable-next-line no-console
+  console.log('SIGINT received — exiting');
+  process.exit(0);
+});
+process.on('SIGTERM', () => {
+  // eslint-disable-next-line no-console
+  console.log('SIGTERM received — exiting');
+  process.exit(0);
+});
+
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
