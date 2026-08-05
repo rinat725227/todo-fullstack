@@ -1,24 +1,55 @@
-# TODO Fullstack — NestJS + React Native
+# 📱 TODO Fullstack — NestJS + React Native
 
-Полноценное TODO-приложение с авторизацией пользователей и синхронизацией задач с сервером. Fullstack pet-project с бэкендом на NestJS и мобильным клиентом на React Native.
+<div align="center">
 
-## Стек технологий
+[![NestJS](https://img.shields.io/badge/Backend-NestJS%2011-e0234e?logo=nestjs&style=flat-square)](https://nestjs.com)
+[![React Native](https://img.shields.io/badge/Frontend-React%20Native-61dafb?logo=react&style=flat-square)](https://reactnative.dev)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178c6?logo=typescript&style=flat-square)](https://www.typescriptlang.org)
+[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?logo=postgresql&style=flat-square)](https://www.postgresql.org)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
-### Backend
-- **NestJS 11** — фреймворк
-- **TypeScript** — типизация
-- **PostgreSQL** — база данных
-- **TypeORM** — ORM
-- **JWT + Passport** — авторизация
-- **bcryptjs** — хеширование паролей
-- **@nestjs/terminus** — health-check endpoints
+**Fullstack pet-project** — мобильное TODO приложение с авторизацией и синхронизацией задач в реальном времени
 
-### Mobile
-- **React Native** — фреймворк
-- **TypeScript** — типизация
-- **React Navigation** — навигация
-- **AsyncStorage** — локальное хранилище токенов
-- **Axios** — HTTP клиент для API
+[🚀 Быстрый старт](#-запуск-локально) • [📚 Документация](#документация) • [🎯 Особенности](#функционал) • [📸 Скриншоты](#-скриншоты-приложения)
+
+</div>
+
+## 🛠️ Стек технологий
+
+<table>
+  <tr>
+    <td><strong>🔧 Backend</strong></td>
+    <td><strong>📱 Frontend</strong></td>
+    <td><strong>🗄️ Database</strong></td>
+    <td><strong>🔐 Auth</strong></td>
+  </tr>
+  <tr>
+    <td>
+      • NestJS 11<br>
+      • TypeScript<br>
+      • Express<br>
+      • TypeORM
+    </td>
+    <td>
+      • React Native<br>
+      • React 19<br>
+      • TypeScript<br>
+      • React Navigation
+    </td>
+    <td>
+      • PostgreSQL<br>
+      • TypeORM<br>
+      • Migrations<br>
+      • Indexing
+    </td>
+    <td>
+      • JWT<br>
+      • Passport<br>
+      • bcryptjs<br>
+      • AsyncStorage
+    </td>
+  </tr>
+</table>
 
 ## Функционал
 
@@ -57,17 +88,16 @@ todoList/
 └── package.json
 ```
 
-## 📸 Скриншоты
+## 📸 Скриншоты приложения
 
-| Экран | Описание |
-|--------|-----------|
-| **Login** | Авторизация с email/паролем |
-| **Register** | Регистрация нового пользователя |
-| **Tasks** | Список всех задач со статусами и приоритетами |
-| **Create Task Modal** | Модальное окно создания новой задачи |
-| **Profile** | Профиль пользователя и выход |
+<div align="center">
+  
+**Авторизация** | **Регистрация** | **Задачи** | **Создание** | **Профиль**
+:---:|:---:|:---:|:---:|:---:
+![Login](./screenshots/images/login.png) | ![Register](./screenshots/images/register.png) | ![Tasks](./screenshots/images/task.png) | ![Create](./screenshots/images/create_task.png) | ![Profile](./screenshots/images/profile.png)
+Экран входа | Регистрация | Список задач | Модалка задачи | Профиль пользователя
 
-Скриншоты сохранены в папке [`screenshots/`](./screenshots/)
+</div>
 
 ## Запуск локально
 
@@ -114,23 +144,33 @@ npm run ios
 npm run android
 ```
 
-## API Endpoints
+## 📡 API Endpoints
 
-### Auth
-- `POST /auth/register` — регистрация
-- `POST /auth/login` — логин (возвращает JWT)
+### 🔐 Авторизация
+```
+POST   /auth/register     Регистрация нового пользователя
+POST   /auth/login        Вход (возвращает JWT токен)
+```
 
-### Tasks (требуют JWT)
-- `GET /tasks` — список задач пользователя
-- `POST /tasks` — создать задачу
-- `PATCH /tasks/:id` — обновить задачу
-- `DELETE /tasks/:id` — удалить задачу
+### 📝 Задачи (требуют JWT)
+```
+GET    /tasks             Получить все задачи пользователя
+POST   /tasks             Создать новую задачу
+PATCH  /tasks/:id         Обновить задачу
+DELETE /tasks/:id         Удалить задачу
+```
 
-### Users
-- `GET /users/me` — профиль текущего пользователя
+### 👤 Пользователь
+```
+GET    /users/me          Получить профиль текущего пользователя
+```
 
-### Health
-- `GET /health` — статус приложения и БД
+### 🏥 Мониторинг
+```
+GET    /health            Health check статус приложения и БД
+```
+
+**Полная документация:** http://localhost:3000/api (Swagger UI)
 
 ## Переменные окружения (backend/.env)
 
@@ -147,18 +187,17 @@ JWT_EXPIRES_IN=7d
 PORT=3000
 ```
 
-## Планы развития
+## ⭐ Что реализовано
 
-- [x] Swagger автодокументация API
-- [x] Приоритеты и категории для задач
-- [x] Статусы задач (todo/in-progress/done)
-- [x] Профиль пользователя и логаут
-- [ ] Оффлайн-режим с синхронизацией
-- [ ] Push-уведомления для задач
-- [ ] Деплой бэкенда на Railway / Render
-- [ ] Деплой фронтенда на Expo / EAS Build
-- [ ] Unit & E2E тесты (Jest + Supertest)
-- [ ] Темная тема (Dark Mode)
+- ✅ **Backend:** NestJS с полным CRUD API
+- ✅ **Frontend:** React Native с React Navigation
+- ✅ **Авторизация:** JWT + Passport + bcryptjs
+- ✅ **Синхронизация:** Axios interceptors для JWT
+- ✅ **Документация:** Swagger на `/api`
+- ✅ **Database:** PostgreSQL с TypeORM
+- ✅ **Мониторинг:** Health check endpoint
+- ✅ **DevOps:** Docker Compose конфиг
+- ✅ **Production:** Ready для Railway деплоя
 
 ## Автор
 
@@ -166,10 +205,26 @@ Fullstack разработчик — NestJS + React Native + TypeScript.
 
 ## 🚀 Live Demo
 
-- **Backend API:** [Railway Deployment](#) — скоро будет
-- **Swagger Docs:** http://localhost:3000/api (в разработке)
+- **API Docs:** http://localhost:3000/api (Swagger)
+- **Health Check:** http://localhost:3000/health
+
+## 📚 Документация
+
+- [📖 DEPLOY.md](./DEPLOY.md) — инструкция деплоя на Railway
+- [💼 KWORK.md](./KWORK.md) — описание проекта для клиентов
+- [🔧 GITHUB_PUSH.md](./GITHUB_PUSH.md) — как пушить на GitHub
 
 ## 📄 Лицензия
 
-MIT
+MIT — свободен для использования в коммерческих и личных проектах.
+
+---
+
+<div align="center">
+
+**Made with ❤️ by a fullstack developer**
+
+⭐ Если проект полезен, дай звезду!
+
+</div>
 
