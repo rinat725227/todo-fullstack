@@ -1,18 +1,6 @@
-# 📱 TODO Fullstack — NestJS + React Native
+# TODO Fullstack — NestJS + React Native
 
-<div align="center">
-
-[![NestJS](https://img.shields.io/badge/Backend-NestJS%2011-e0234e?logo=nestjs&style=flat-square)](https://nestjs.com)
-[![React Native](https://img.shields.io/badge/Frontend-React%20Native-61dafb?logo=react&style=flat-square)](https://reactnative.dev)
-[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178c6?logo=typescript&style=flat-square)](https://www.typescriptlang.org)
-[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?logo=postgresql&style=flat-square)](https://www.postgresql.org)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
-
-**Fullstack pet-project** — мобильное TODO приложение с авторизацией и синхронизацией задач в реальном времени
-
-[🚀 Быстрый старт](#-запуск-локально) • [📚 Документация](#документация) • [🎯 Особенности](#функционал) • [📸 Скриншоты](#-скриншоты-приложения)
-
-</div>
+Простой и понятный README для pet-project: backend на NestJS и мобильный клиент на React Native. Скриншоты находятся в папке `screenshots/images`.
 
 ## 🛠️ Стек технологий
 
